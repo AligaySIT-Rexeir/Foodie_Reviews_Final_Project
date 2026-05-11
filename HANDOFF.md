@@ -1,6 +1,6 @@
 Markdown
 
-# 📦 Project Handoff: [Project Name]
+# 📦 Project Handoff: [Foodie Reviews]
 ## 📝 Overview
 Foodie Reviews is a local food review website built for food lovers in Baguio City, featuring honest reviews, ratings, hidden gem spots, and Google Maps integration. It allows users to browse food cards by category, sumbit star ratings and comments, and discover local restuarants and dishes.
 ## 🛠 Tech Stack
