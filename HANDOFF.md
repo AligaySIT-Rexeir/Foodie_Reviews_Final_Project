@@ -15,10 +15,10 @@ Follow these steps to get the project running locally:
 4. Or you can use the live server in VScode
 
 ## 🚀 Deployment
-* **Live URL:** [Link to the website]
-* **Hosting:** (e.g., Vercel, AWS, Heroku)
-* **Auto-Deploy:** Does it deploy automatically when you push to
-Main? (Yes/No)
+* Live URL:(https://aligaysit-rexeir.github.io/Foodie_Reviews_Final_Project/index.html)
+* Hosting: Github
+* Auto-Deploy: Does it deploy automatically when you push to
+Main? Yes
 ## ⚠️ Vital Info (Read This!)
 * Secret Keys: None
 *Tricky Parts: 
